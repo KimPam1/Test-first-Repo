@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Creation</title>
+    <script>
+        var c = new Array();
+        c[0] = "Hello";
+        c[1] = "Freya";
+        c[2] = "Aarav";
+        document.write(c + "</br>"); // Output: Hello,Freya,Aarav
+        document.write(c[0] + " " + c[1] + " " + c[2] + "</br>"); // Output: Hello Freya Aarav
+        var arr = [1, 2, 3, 4, 5];
+        document.write(arr + "</br>"); // Output: 1,2,3,
+        var arr1 = new Array(2, 1.3, "bhavyata", "Alfa","Juliet"); // Output: []
+        var arr2 = new Array(0,7); // Output: [empty × 7]
+        document.write(arr1 + "</br>");
+        document.write(arr2 + "</br>");
+        document.write(arr1.length + "</br>"); // Output: 3
+        document.write(arr2.length + "</br>"); // Output: 7
+        document.write(arr1[0] + "</br>"); // Output: 2
+        document.write(arr1[1] + "</br>"); // Output: 1.3
+        document.write(arr1[2] + "</br>"); // Output: bhavyata
+        document.write(arr1[3] + "</br>"); // Output: undefined
+        document.write(arr1[0, 4] + "</br>"); // Output: undefined
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
