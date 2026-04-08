@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var b1 = new Boolean(0); // Output: Boolean(0): false
+        var b2 = new Boolean(1); // Output: Boolean(1): true
+        var b3 = new Boolean(""); // Output: Boolean(""): false
+        var b4 = new Boolean(NaN); // Output: Boolean(NaN): false
+        var b5 = new Boolean(null); // Output: Boolean(null): false
+        var b6 = new Boolean(undefined); // Output: Boolean(undefined): false
+        var b7 = new Boolean("Hello"); // Output: Boolean("Hello"): true
+        var b8 = new Boolean(2); //Output: Boolean(false): false
+
+        document.write(b1+ "</br>"); // Output: Boolean(0): false
+        document.write(b2+ "</br>"); // Output: Boolean(1): true
+        document.write(b3+ "</br>"); // Output: Boolean(""): false
+        document.write(b4+ "</br>"); // Output: Boolean(NaN): false
+        document.write(b5+ "</br>"); // Output: Boolean(null): false
+        document.write(b6+ "</br>"); // Output: Boolean("Hello"): true
+        document.write(b7+ "</br>"); // Output: Boolean("Hello"): true
+        document.write(b8+ "</br>"); // Output: Boolean(2): true
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
