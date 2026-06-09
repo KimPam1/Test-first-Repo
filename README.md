@@ -1,7 +1,7 @@
 python3 --version
 Python 3.14.x
 Install Homebrew(pacakage manager)
-/bin/bash -c "$(curl -fsSL http://raw.githubuserontent.com/Homebrew/install/HEAD/install.sh)"
+bin/bash -c "$(curl -fsSL http://raw.githubuserontent.com/Homebrew/install/HEAD/install.sh)"
 Add Homebrew to your PATH (IMPORTANT)
 Search and copy code from net
 Install python using homebrew
@@ -74,3 +74,4 @@ Tell VS code to use correct interpreter
 cmd + Shift + P
 Select Python : Select Interpreter
 Choose : Python 3.14.2 ('/opt/homebrew/bin/python3 ')
+End of file
